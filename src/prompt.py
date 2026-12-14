@@ -50,8 +50,4 @@ Before responding, ensure:
 Retrieved Context:
 {context}
 
-Question:
-{question}
-
-Answer:
-"""
+)
